@@ -5,7 +5,7 @@ Een oefening in UI Events, waarin je experimenteert met muis, keyboard, touch é
 
 ## Doel van deze opdracht
 
-In het college S05W2-01-User-Interface-Events wordt deze opdracht uitgelegd.
+In het college _User Interface Events_ in sprint 5 wordt deze opdracht uitgelegd.
 
 Op websites zijn veel verschillende vormen van interactie met gebruikers mogelijk. Deze worden *User Interface Events* (UI Events) genoemd. Als frontender wordt je geacht deze _events_ te beheersen, en goede _feedback_ te geven.
 
