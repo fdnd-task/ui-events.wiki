@@ -74,7 +74,7 @@ Link naar specifieke bronnen die je denkt nodig te hebben, en beschrijf in eigen
 
 ### Ontwerpen
 
-Maak eerst een snelle schets van de interactie en de feedback die je de gebruiker wilt geven.
+Maak eerst een snelle schets van de interactie en animatie die je gaat maken.
 
 Onderzoek hoe je de interactie zou kunnen bouwen. 
 Maak een breakdownschets om te onderzoeken welke JS en CSS je nodig hebt. 
